@@ -1147,6 +1147,7 @@ Let's crack those coding interviews one problem at a time!
 | ------- | ------- |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2573-find-the-string-with-lcp](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/2573-find-the-string-with-lcp/) | Hard |
 | [2685-count-the-number-of-complete-components](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/2685-count-the-number-of-complete-components/) | Medium |
@@ -1157,6 +1158,7 @@ Let's crack those coding interviews one problem at a time!
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/2685-count-the-number-of-complete-components/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/3286-find-a-safe-walk-through-a-grid/) | Medium |
