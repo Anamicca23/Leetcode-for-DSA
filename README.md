@@ -755,6 +755,7 @@ Let's crack those coding interviews one problem at a time!
 | [1306-jump-game-iii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1306-jump-game-iii/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1331-rank-transform-of-an-array/) | Easy |
 | [1345-jump-game-iv](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1345-jump-game-iv/) | Hard |
+| [1357-apply-discount-every-n-orders](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1536-minimum-swaps-to-arrange-a-binary-grid/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1559-detect-cycles-in-2d-grid/) | Medium |
@@ -1049,6 +1050,7 @@ Let's crack those coding interviews one problem at a time!
 | [1189-maximum-number-of-balloons](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1189-maximum-number-of-balloons/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1331-rank-transform-of-an-array/) | Easy |
 | [1345-jump-game-iv](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1345-jump-game-iv/) | Hard |
+| [1357-apply-discount-every-n-orders](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
@@ -1230,6 +1232,7 @@ Let's crack those coding interviews one problem at a time!
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1622-fancy-sequence](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1622-fancy-sequence/) | Hard |
 | [2069-walking-robot-simulation-ii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/2069-walking-robot-simulation-ii/) | Medium |
 ## Segment Tree
