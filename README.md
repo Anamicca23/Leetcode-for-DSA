@@ -1126,6 +1126,7 @@ Let's crack those coding interviews one problem at a time!
 | ------- | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| [1201-ugly-number-iii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1201-ugly-number-iii/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [2540-minimum-common-value](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/2540-minimum-common-value/) | Easy |
@@ -1183,6 +1184,7 @@ Let's crack those coding interviews one problem at a time!
 | [0788-rotated-digits](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/0788-rotated-digits/) | Medium |
 | [0877-stone-game](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/0877-stone-game/) | Medium |
 | [1140-stone-game-ii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1140-stone-game-ii/) | Medium |
+| [1201-ugly-number-iii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1201-ugly-number-iii/) | Medium |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1344-angle-between-hands-of-a-clock/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1510-stone-game-iv](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1510-stone-game-iv/) | Hard |
@@ -1374,6 +1376,7 @@ Let's crack those coding interviews one problem at a time!
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1201-ugly-number-iii/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3312-sorted-gcd-pair-queries](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/3312-sorted-gcd-pair-queries/) | Hard |
@@ -1418,6 +1421,7 @@ Let's crack those coding interviews one problem at a time!
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1201-ugly-number-iii/) | Medium |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3312-sorted-gcd-pair-queries](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/3312-sorted-gcd-pair-queries/) | Hard |
 ## Monotonic Stack
@@ -1483,4 +1487,20 @@ Let's crack those coding interviews one problem at a time!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/0005-longest-palindromic-substring/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
