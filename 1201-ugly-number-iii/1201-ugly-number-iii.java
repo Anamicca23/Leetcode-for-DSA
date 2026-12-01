@@ -1,24 +1,22 @@
-import java.math.BigInteger;
-
 class Solution {
     public int nthUglyNumber(int n, int a, int b, int c) {
-        long ab = lcm(a, b), ac = lcm(a, c), bc = lcm(b, c), abc = lcm(ab, c);
-        LongUnaryOperator count = x -> x / a + x / b + x / c - x / ab - x / bc - x / ac + x / abc;  // ugly numbers up to x
+        long low = 1;
+        long high = 2000000000L;
+        long ab = lcm(a, b);
+        long bc = lcm(b, c);
+        long ac = lcm(a, c);
+        long abc = lcm(ab, c);
 
-        long x = BigInteger.valueOf(n).multiply(BigInteger.valueOf(abc))  // n * abc does not fit in long
-                .divide(BigInteger.valueOf(count.applyAsLong(abc))).longValue();  // every abc numbers hold count(abc) ugly ones, evenly enough
-        x = Math.max(x / a * a, Math.max(x / b * b, x / c * c));  // the last ugly number up to x
-        long have = count.applyAsLong(x);
-        while (have < n) {  // too few: step to the next ugly number
-            x = Math.min(x - x % a + a, Math.min(x - x % b + b, x - x % c + c));
-            have++;
+        while (low < high) {
+            long mid = low + (high - low) / 2;
+            long count = mid / a + mid / b + mid / c - mid / ab - mid / bc - mid / ac + mid / abc;
+            if (count < n) {
+                low = mid + 1;
+            } else {
+                high = mid;
+            }
         }
-        while (have > n) {  // too many: step back to the previous one
-            x--;
-            x = Math.max(x / a * a, Math.max(x / b * b, x / c * c));
-            have--;
-        }
-        return (int) x;
+        return (int) low;
     }
 
     private long gcd(long x, long y) {
@@ -26,6 +24,6 @@ class Solution {
     }
 
     private long lcm(long x, long y) {
-        return x / gcd(x, y) * y;
+        return (x / gcd(x, y)) * y;
     }
 }
