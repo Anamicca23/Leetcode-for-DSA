@@ -749,6 +749,7 @@ Let's crack those coding interviews one problem at a time!
 | [0874-walking-robot-simulation](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/0874-walking-robot-simulation/) | Medium |
 | [0877-stone-game](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/0877-stone-game/) | Medium |
 | [1140-stone-game-ii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1140-stone-game-ii/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1260-shift-2d-grid](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1260-shift-2d-grid/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1288-remove-covered-intervals/) | Medium |
 | [1301-number-of-paths-with-max-score](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1301-number-of-paths-with-max-score/) | Hard |
@@ -927,6 +928,7 @@ Let's crack those coding interviews one problem at a time!
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1189-maximum-number-of-balloons/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
@@ -1048,6 +1050,7 @@ Let's crack those coding interviews one problem at a time!
 | [0012-integer-to-roman](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/0012-integer-to-roman/) | Medium |
 | [0874-walking-robot-simulation](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/0874-walking-robot-simulation/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1189-maximum-number-of-balloons/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1331-rank-transform-of-an-array/) | Easy |
 | [1345-jump-game-iv](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1345-jump-game-iv/) | Hard |
 | [1357-apply-discount-every-n-orders](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
@@ -1148,6 +1151,7 @@ Let's crack those coding interviews one problem at a time!
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/2076-process-restricted-friend-requests/) | Hard |
@@ -1250,6 +1254,7 @@ Let's crack those coding interviews one problem at a time!
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1288-remove-covered-intervals/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1331-rank-transform-of-an-array/) | Easy |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
@@ -1326,6 +1331,7 @@ Let's crack those coding interviews one problem at a time!
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1306-jump-game-iii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1306-jump-game-iii/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
@@ -1357,6 +1363,7 @@ Let's crack those coding interviews one problem at a time!
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Anamicca23/Leetcode-for-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1306-jump-game-iii](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1345-jump-game-iv/) | Hard |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Anamicca23/Leetcode-for-DSA/tree/master/1559-detect-cycles-in-2d-grid/) | Medium |
